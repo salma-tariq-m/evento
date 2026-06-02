@@ -17,13 +17,13 @@ return new class extends Migration
             $table->string('email', 150)->unique();
             $table->string('mot_de_passe');
             $table->enum('role', ['admin', 'user'])->default('user');
-            $table->timestamp('created_at')->useCurrent();
+            $table->timestamps();
         });
 
         Schema::create('password_reset_tokens', function (Blueprint $table) {
             $table->string('email')->primary();
             $table->string('token');
-            $table->timestamp('created_at')->nullable();
+            $table->timestamps();
         });
 
         Schema::create('sessions', function (Blueprint $table) {

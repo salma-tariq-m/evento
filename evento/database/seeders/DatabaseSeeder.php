@@ -25,9 +25,9 @@ class DatabaseSeeder extends Seeder
 
         // Create Regular User
         User::create([
-            'nom' => 'John Doe',
-            'email' => 'john@example.com',
-            'mot_de_passe' => Hash::make('password'),
+            'nom' => 'salma tariq',
+            'email' => 'salma@evento.com',
+            'mot_de_passe' => Hash::make('tariq@salma'),
             'role' => 'user',
         ]);
 
