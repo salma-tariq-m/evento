@@ -10,11 +10,11 @@
                 <img src="https://images.unsplash.com/photo-1540575861501-7cf05a4b125a?auto=format&fit=crop&w=1200&q=80" class="img-fluid w-100" style="height: 300px; object-fit: crop;" alt="Event cover">
                 <div class="position-absolute top-0 end-0 m-3">
                     @if($event->statut === 'ouvert')
-                        <span class="badge bg-success fs-6">Ouvert</span>
+                        <span class="badge badge-status badge-status-success">Ouvert</span>
                     @elseif($event->statut === 'complet')
-                        <span class="badge fs-6" style="background: var(--orange); color: var(--navy);">Complet</span>
+                        <span class="badge badge-status badge-status-warning">Complet</span>
                     @else
-                        <span class="badge bg-danger fs-6">Annulé</span>
+                        <span class="badge badge-status badge-status-danger">Annulé</span>
                     @endif
                 </div>
             </div>

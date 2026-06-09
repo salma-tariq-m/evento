@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
 
         // Create some events
         $categories = ['Conférence', 'Atelier', 'Networking', 'Concert', 'Sport'];
-        $locations = ['Paris', 'Lyon', 'Marseille', 'Bordeaux', 'Lille'];
+        $locations = ['Rabat', 'Fes', 'Marakech', 'Temara', 'Casablanca'];
 
         for ($i = 1; $i <= 10; $i++) {
             Evenement::create([
